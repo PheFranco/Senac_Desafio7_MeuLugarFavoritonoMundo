@@ -1,0 +1,4 @@
+body{
+    background: linear-gradient(180deg, rgba(255, 19, 19, 0.87) 0%,
+     rgb(255, 255, 255) 20%, rgb(4, 4, 209) 50%, rgb(255, 255, 255) 80% , rgb(255, 0, 0) 100%);
+}

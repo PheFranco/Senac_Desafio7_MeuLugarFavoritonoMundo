@@ -1,0 +1,16 @@
+body {
+    background: linear-gradient(180deg, rgba(167, 144, 144, 0.87) 0%,
+     rgba(78, 57, 57, 0.87) 40%, rgb(66, 23, 23) 100%);
+}
+
+h1 {
+    color: #fff;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h2,h3,p,a {
+    color: #fff;
+    text-align: center;
+    margin-top: 20px;
+}
