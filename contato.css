@@ -1,4 +1,26 @@
-body {
-    background: linear-gradient(180deg, rgba(167, 144, 144, 0.87) 0%,
-     rgba(78, 57, 57, 0.87) 40%, rgb(66, 23, 23) 100%);
+/* contato.css - estilos compatíveis com word.css (tema escuro) */
+/* contato.css atualizado para harmonizar com portfólio */
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.contact-form{display:flex;flex-direction:column;gap:.8rem;max-width:680px}
+.contact-form label{font-weight:700;color:var(--text);letter-spacing:.2px}
+.contact-form input,.contact-form textarea{padding:.8rem;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text)}
+.contact-form button{background:var(--accent);color:#000;padding:.7rem 1rem;border-radius:8px;border:none;cursor:pointer;font-weight:700}
+.contact-form button:hover{opacity:.95}
+
+@media (max-width:900px){
+    .contact-form{width:100%}
+}
+
+/* Cartão do formulário */
+.contact-section{display:flex;justify-content:center;padding:3rem 0}
+.contact-inner{width:100%;max-width:900px}
+.contact-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:2rem;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03)}
+.contact-card h1{margin-top:0}
+.form-actions{display:flex;gap:1rem;align-items:center;margin-top:1rem}
+.primary{background:var(--accent);color:#000;padding:.8rem 1.2rem;border-radius:8px;border:none;cursor:pointer;font-weight:800}
+.primary:focus{outline:3px solid var(--focus);outline-offset:2px}
+
+@media (max-width:600px){
+    .contact-card{padding:1rem}
+    .form-actions{flex-direction:column;align-items:stretch}
 }

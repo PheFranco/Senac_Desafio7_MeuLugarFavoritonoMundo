@@ -1,30 +1,92 @@
+
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Meu Lugar Favorito</title>
     <link rel="stylesheet" href="word.css">
     <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
+    <a href="#main" class="skip-link">Pular para o conteúdo</a>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="city1.html">Cidade 1</a></li>
-                <li><a href="city2.html">Cidade 2</a></li>
-                <li><a href="city3.html">Cidade 3</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="city1.html">Japão</a></li>
+                    <li><a href="city2.html">França</a></li>
+                    <li><a href="city3.html">Tailândia</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section>
-            <h1>Bem-vindo ao nosso site!</h1>
-            <p>Este é o seu lugar favorito no mundo!</p>
+    <main id="main" class="container">
+        <section class="portfolio-hero">
+            <div class="hero-grid">
+                <div class="hero-left">
+                    <h1>PORTFÓLIO DE VIAGENS</h1>
+                    <p class="small">Pequenas histórias, grandes memórias. Uma curadoria de imagens e lugares que marcaram.</p>
+                </div>
+                <div class="hero-right">
+                    <div class="mosaic">
+                        <div class="m1"><img src="imagens/bandeirat.jpg" alt="Paris"></div>
+                        <div class="m2"><img src="imagens/bandeiraj.jpg" alt="Tóquio"></div>
+                        <div class="m3"><img src="imagens/bandeiraf.jpg" alt="Tailândia"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="about-inner">
+                <div class="about-left">
+                    <img class="avatar" src="imagens/franca/paris.jpg" alt="Autor">
+                </div>
+                <div class="about-right">
+                    <h2>Quem sou eu</h2>
+                    <p>Sou um viajante apaixonado por paisagens e pequenas narrativas. Este site reúne minhas lembranças
+                    preferidas e fotografias que contam histórias.</p>
+                    <h3>Minha formação</h3>
+                    <p class="small">Fotografia, Viagens e Curadoria — cursos e experiências.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="works">
+            <h2>Algumas obras em destaque de cada País</h2>
+            <div class="works-list">
+                <article class="work">
+                    <div class="num">01</div>
+                    <div class="thumb"><img src="imagens/pinturaf.jpg" alt="Pintura histórica romântica. Comemora a Revolução Francesa de 1830 (Revolução de Julho) em 28 de julho de 1830."></div>
+                    <div class="meta">
+                        <h3> La liberté guidant le peuple</h3>
+                        <p class="small">Uma pintura da França.</p>
+                    </div>
+                </article>
+                <article class="work">
+                    <div class="num">02</div>
+                    <div class="thumb"><img src="imagens/pinturap.jpg" alt="Princess Takiyasha summoning a skeleton spectre to frighten Mitsukuni at her father Taira Masakado's ruined palace at Soma. Signed, sealed, marked and inscribed triptych print, Tenpo Era."></div>
+                    <div class="meta">
+                        <h3>Princess Takiyasha summoning a skeleton</h3>
+                        <p class="small">Uma pintura do Japão.</p>
+                    </div>
+                </article>
+                <article class="work">
+                    <div class="num">03</div>
+                    <div class="thumb"><img src="imagens/pinturat.jpg" alt="Uma pintura que descreve a história tailandesa antiga de Ramayana no templo de Buddha de Esmeralda, Wat Phra Kaew, Banguecoque, Tailândia"></div>
+                    <div class="meta">
+                        <h3>Rayamana</h3>
+                        <p class="small">Uma pintura da Tailândia.</p>
+                    </div>
+                </article>
+            </div>
         </section>
     </main>
-    
+
 </body>
 </html>

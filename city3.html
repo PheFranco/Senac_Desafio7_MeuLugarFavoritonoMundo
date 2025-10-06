@@ -1,26 +1,60 @@
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Tailândia</title>
     <link rel="stylesheet" href="word.css">
     <link rel="stylesheet" href="city3.css">
 </head>
-<body>
+<body data-page="tailandia">
+    <a href="#main" class="skip-link">Pular para o conteúdo</a>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="city1.html">Japão</a></li>
-                <li><a href="city2.html">França</a></li>
-                <li><a href="city3.html">Tailândia</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="city1.html">Japão</a></li>
+                    <li><a href="city2.html">França</a></li>
+                    <li><a href="city3.html">Tailândia</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <main>
-        <section></section>
-            <h1>Tailândia</h1>
+    <main id="main" class="container">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Tailândia</h1>
+                <p>Entre templos dourados, mercados que borbulham cores e sabores que explodem no paladar,
+                a Tailândia acolhe com calor e alegria. Cada pôr do sol nas ilhas é uma promessa de paz, e
+                cada sorriso um convite a voltar.</p>
+            </div>
+        </section>
+        <section class="gallery">
+            <h2>Momentos na Tailândia</h2>
+            <div class="grid">
+                <figure>
+                    <img loading="lazy" src="imagens/tailandia/tailandia-740x415.jpg" alt="Ilha da Tailândia" data-full="imagens/tailandia/tailandia-740x415.jpg">
+                </figure>
+                <figure>
+                    <img loading="lazy" src="imagens/tailandia/loi_krathong-tai.jpg" alt="Festival Loi Krathong" data-full="imagens/tailandia/loi_krathong-tai.jpg">
+                </figure>
+                <figure>
+                    <img loading="lazy" src="imagens/tailandia/coracaotailandia.jpg" alt="Coração da Tailândia" data-full="imagens/tailandia/coracaotailandia.jpg">
+                </figure>
+            </div>
         </section>
     </main>
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button class="lightbox-close" aria-label="Fechar">✕</button>
+      <img class="lightbox-img" src="" alt="">
+      <p class="lightbox-caption"></p>
+    </div>
+
+    <script src="scripts.js" defer></script>
+
 </body>
+</html>

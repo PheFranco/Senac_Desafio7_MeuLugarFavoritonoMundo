@@ -1,16 +1,30 @@
-body {
-    background: linear-gradient(180deg, rgba(167, 144, 144, 0.87) 0%,
-     rgba(78, 57, 57, 0.87) 40%, rgb(66, 23, 23) 100%);
-}
+/* index.css - estilo portfólio inspirado no anexo */
+/* usamos variáveis do word.css */
+.portfolio-hero{border-bottom:1px solid rgba(255,255,255,0.04);padding-bottom:2rem}
+.hero-grid{display:flex;gap:2rem;align-items:center}
+.hero-left{flex:1}
+.hero-right{flex:1}
+.hero-left h1{font-size:2.2rem;color:var(--text);margin:0 0 .5rem}
+.hero-left .small{color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,80px);gap:.5rem}
+.mosaic .m1{grid-column:1/span 1;grid-row:1/span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:6px}
 
-h1 {
-    color: #fff;
-    text-align: center;
-    margin-top: 50px;
-}
+.about{padding:2rem 0;border-bottom:1px solid rgba(255,255,255,0.04)}
+.about-inner{display:flex;gap:1.5rem;align-items:center}
+.about-left .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover}
+.about-right h2{margin:0 0 .5rem}
 
-h2,h3,p,a {
-    color: #fff;
-    text-align: center;
-    margin-top: 20px;
+.works{padding:2rem 0}
+.works-list{display:grid;gap:0}
+.work{display:grid;grid-template-columns:72px 140px 1fr;gap:1rem;align-items:center;padding:1.2rem 0;border-top:1px solid rgba(255,255,255,0.04)}
+.work .num{font-weight:800;color:var(--muted);font-size:1.1rem}
+.work .thumb img{width:100%;height:80px;object-fit:cover;border-radius:6px}
+.work .meta h3{margin:0;color:var(--text);letter-spacing:.6px}
+.work .meta .small{color:var(--muted)}
+
+@media (max-width:900px){
+  .hero-grid{flex-direction:column}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto;}
+  .work{grid-template-columns:40px 80px 1fr}
 }

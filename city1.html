@@ -1,26 +1,61 @@
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Japão</title>
     <link rel="stylesheet" href="word.css">
     <link rel="stylesheet" href="city1.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="city1.html">Japao</a></li>
-                <li><a href="city2.html">franca</a></li>
-                <li><a href="city3.html">tailandia</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
-</header>
-    <main>
-        <h1>Japao</h1>
-    </main>
+<body data-page="japao">
     
-</body> 
+    <a href="#main" class="skip-link">Pular para o conteúdo</a>
+    <header>
+        <div class="container">
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="city1.html">Japão</a></li>
+                    <li><a href="city2.html">França</a></li>
+                    <li><a href="city3.html">Tailândia</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+        <main id="main" class="container">
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>Japão</h1>
+                    <p>Entre luzes de neon, templos que sussurram séculos de história e jardins que convidam
+                    à calma, o Japão é um encontro entre o antigo e o moderno. Caminhar por Tóquio é provar
+                    o futuro; perder-se em Kyoto é redescobrir a tranquilidade. Voltei com a alma iluminada
+                    pelas pequenas ordens e grandes contrastes desta viagem inesquecível.</p>
+                </div>
+            </section>
+            <section class="gallery">
+                <h2>Momentos no Japão</h2>
+                <div class="grid">
+                    <figure>
+                        <img loading="lazy" src="imagens/japao/capa-tokyo-japao.jpeg" alt="Tóquio" data-full="imagens/japao/capa-tokyo-japao.jpeg">
+                    </figure>
+                    <figure>
+                        <img loading="lazy" src="imagens/japao/kyoto-japao-198-c.jpg" alt="Kyoto" data-full="imagens/japao/kyoto-japao-198-c.jpg">
+                    </figure>
+                    <figure>
+                        <img loading="lazy" src="imagens/japao/87661431_BV-VIAJANDO-AO-JAPAO.jpg" alt="Paisagem do Japão" data-full="imagens/japao/87661431_BV-VIAJANDO-AO-JAPAO.jpg">
+                    </figure>
+                </div>
+            </section>
+        </main>
+
+        <!-- Lightbox modal -->
+        <div id="lightbox" class="lightbox" aria-hidden="true">
+          <button class="lightbox-close" aria-label="Fechar">✕</button>
+          <img class="lightbox-img" src="" alt="">
+          <p class="lightbox-caption"></p>
+        </div>
+
+    <script src="scripts.js" defer></script>
+</body>
+</html>

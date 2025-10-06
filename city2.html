@@ -1,26 +1,60 @@
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>França</title>
     <link rel="stylesheet" href="word.css">
     <link rel="stylesheet" href="city2.css">
 </head>
-<body>
+<body data-page="franca">
+    <a href="#main" class="skip-link">Pular para o conteúdo</a>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="city1.html">Japao</a></li>
-                <li><a href="city2.html">franca</a></li>
-                <li><a href="city3.html">tailandia</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="city1.html">Japão</a></li>
+                    <li><a href="city2.html">França</a></li>
+                    <li><a href="city3.html">Tailândia</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-</header>
-    <main>
-        <h1>franca</h1>
+    <main id="main" class="container">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>França</h1>
+                <p>Paris respira arte em cada esquina: cafés que guardam conversas longas, ruas pavimentadas
+                por histórias e o perfume de croissants quentes pela manhã. A viagem foi um passeio entre
+                luzes douradas e catedrais silenciosas — um convite para desacelerar e se encantar.</p>
+            </div>
+        </section>
+        <section class="gallery">
+            <h2>Momentos na França</h2>
+            <div class="grid">
+                <figure>
+                    <img loading="lazy" src="imagens/franca/paris.jpg" alt="Paris" data-full="imagens/franca/paris.jpg">
+                </figure>
+                <figure>
+                    <img loading="lazy" src="imagens/franca/alsacia-tarde.jpg" alt="Alsácia" data-full="imagens/franca/alsacia-tarde.jpg">
+                </figure>
+                <figure>
+                    <img loading="lazy" src="imagens/franca/franca-curiosidades-4oito_18203.jpg" alt="Cenar francês" data-full="imagens/franca/franca-curiosidades-4oito_18203.jpg">
+                </figure>
+            </div>
+        </section>
     </main>
-    
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button class="lightbox-close" aria-label="Fechar">✕</button>
+      <img class="lightbox-img" src="" alt="">
+      <p class="lightbox-caption"></p>
+    </div>
+
+    <script src="scripts.js" defer></script>
+
 </body>
+</html>
