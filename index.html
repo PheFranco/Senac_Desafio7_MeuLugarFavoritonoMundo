@@ -8,85 +8,72 @@
     <link rel="stylesheet" href="word.css">
     <link rel="stylesheet" href="index.css">
 </head>
-
-<body>
-    <a href="#main" class="skip-link">Pular para o conteúdo</a>
-    <header>
-        <div class="container">
-            <nav aria-label="Principal">
-                <ul>
-                    <li><a href="index.html">Início</a></li>
-                    <li><a href="city1.html">Japão</a></li>
-                    <li><a href="city2.html">França</a></li>
-                    <li><a href="city3.html">Tailândia</a></li>
-                    <li><a href="contato.html">Contato</a></li>
-                </ul>
-            </nav>
-        </div>
+<body class="has-hero">
+    <header class="main-header">
+        <nav class="main-nav-bar">
+            <div class="logo">VisitasDoPhe</div>
+            <ul class="main-nav">
+                <li><a href="index.html" class="nav-highlight">Início</a></li>
+                <li><a href="city1.html">Japão</a></li>
+                <li><a href="city2.html">França</a></li>
+                <li><a href="city3.html">Tailândia</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <main id="main" class="container">
-        <section class="portfolio-hero">
-            <div class="hero-grid">
-                <div class="hero-left">
-                    <h1>PORTFÓLIO DE VIAGENS</h1>
-                    <p class="small">Pequenas histórias, grandes memórias. Uma curadoria de imagens e lugares que marcaram.</p>
+    <main>
+        <!-- HERO FULLSCREEN -->
+        <section class="hero-fullscreen" style="background-image:url('imagens/index1.jpg')">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title-big">Visite<br>O Mundo</h1>
+                <div class="hero-details">
+                    <div class="hero-detail">Paisagens, cultura e tecnologia</div>
+                    <div class="hero-detail">Experiências únicas</div>
                 </div>
-                <div class="hero-right">
-                    <div class="mosaic">
-                        <div class="m1"><img src="imagens/bandeirat.jpg" alt="Paris"></div>
-                        <div class="m2"><img src="imagens/bandeiraj.jpg" alt="Tóquio"></div>
-                        <div class="m3"><img src="imagens/bandeiraf.jpg" alt="Tailândia"></div>
+                
+            </div>
+          
+        </section>
+
+        <!-- TOURS GRID -->
+        <section class="tours tours-home">
+            <h2 class="tours-title">POPULARES TOURS</h2>
+            <div class="tours-grid">
+                 <article class="tour-card">
+                    <img src="imagens/bandeiraj.jpg" alt="Tour Japão">
+                    <div class="overlay">
+                        <h4>TUR #1</h4>
+                        <p>Japão: templos e tradição</p>
                     </div>
-                </div>
+                </article>
+                    <article class="tour-card">
+                    <img src="imagens/bandeiraf.jpg" alt="Tour França">
+                    <div class="overlay">
+                        <h4>TUR #2</h4>
+                        <p>França: história e arte</p>
+                    </div>
+                </article>
+                <article class="tour-card">
+                    <img src="imagens/bandeirat.jpg" alt="Tour Tailândia">
+                    <div class="overlay">
+                        <h4>TUR #3</h4>
+                        <p>Tailandia: praias e cultura</p>
+                    </div>
+                </article>
+                
             </div>
         </section>
 
-        <section class="about">
-            <div class="about-inner">
-                <div class="about-left">
-                    <img class="avatar" src="imagens/franca/paris.jpg" alt="Autor">
-                </div>
-                <div class="about-right">
-                    <h2>Quem sou eu</h2>
-                    <p>Sou um viajante apaixonado por paisagens e pequenas narrativas. Este site reúne minhas lembranças
-                    preferidas e fotografias que contam histórias.</p>
-                    <h3>Minha formação</h3>
-                    <p class="small">Fotografia, Viagens e Curadoria — cursos e experiências.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="works">
-            <h2>Algumas obras em destaque de cada País</h2>
-            <div class="works-list">
-                <article class="work">
-                    <div class="num">01</div>
-                    <div class="thumb"><img src="imagens/pinturaf.jpg" alt="Pintura histórica romântica. Comemora a Revolução Francesa de 1830 (Revolução de Julho) em 28 de julho de 1830."></div>
-                    <div class="meta">
-                        <h3> La liberté guidant le peuple</h3>
-                        <p class="small">Uma pintura da França.</p>
-                    </div>
-                </article>
-                <article class="work">
-                    <div class="num">02</div>
-                    <div class="thumb"><img src="imagens/pinturap.jpg" alt="Princess Takiyasha summoning a skeleton spectre to frighten Mitsukuni at her father Taira Masakado's ruined palace at Soma. Signed, sealed, marked and inscribed triptych print, Tenpo Era."></div>
-                    <div class="meta">
-                        <h3>Princess Takiyasha summoning a skeleton</h3>
-                        <p class="small">Uma pintura do Japão.</p>
-                    </div>
-                </article>
-                <article class="work">
-                    <div class="num">03</div>
-                    <div class="thumb"><img src="imagens/pinturat.jpg" alt="Uma pintura que descreve a história tailandesa antiga de Ramayana no templo de Buddha de Esmeralda, Wat Phra Kaew, Banguecoque, Tailândia"></div>
-                    <div class="meta">
-                        <h3>Rayamana</h3>
-                        <p class="small">Uma pintura da Tailândia.</p>
-                    </div>
-                </article>
+        <!-- CTA FINAL -->
+        <section class="cta-final" style="background-image:url('imagens/index2.jpg')">
+            <div class="cta-overlay"></div>
+            <div class="cta-content">
+                <h2>TRAVEL AND INSPIRE YOUR LIFE</h2>
+                <a href="contato.html" class="cta-btn">Fale comigo</a>
             </div>
         </section>
     </main>
-
 </body>
 </html>

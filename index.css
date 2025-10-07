@@ -1,30 +1,60 @@
-/* index.css - estilo portfólio inspirado no anexo */
-/* usamos variáveis do word.css */
-.portfolio-hero{border-bottom:1px solid rgba(255,255,255,0.04);padding-bottom:2rem}
-.hero-grid{display:flex;gap:2rem;align-items:center}
-.hero-left{flex:1}
-.hero-right{flex:1}
-.hero-left h1{font-size:2.2rem;color:var(--text);margin:0 0 .5rem}
-.hero-left .small{color:var(--muted)}
-.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,80px);gap:.5rem}
-.mosaic .m1{grid-column:1/span 1;grid-row:1/span 2}
-.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+/* NOVO LAYOUT REFINADO */
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font,system-ui,-apple-system,Segoe UI,Roboto,sans-serif);background:#0d0f12;color:#f5f7fa;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{text-decoration:none}
 
-.about{padding:2rem 0;border-bottom:1px solid rgba(255,255,255,0.04)}
-.about-inner{display:flex;gap:1.5rem;align-items:center}
-.about-left .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover}
-.about-right h2{margin:0 0 .5rem}
+/* HEADER agora definido em word.css */
 
-.works{padding:2rem 0}
-.works-list{display:grid;gap:0}
-.work{display:grid;grid-template-columns:72px 140px 1fr;gap:1rem;align-items:center;padding:1.2rem 0;border-top:1px solid rgba(255,255,255,0.04)}
-.work .num{font-weight:800;color:var(--muted);font-size:1.1rem}
-.work .thumb img{width:100%;height:80px;object-fit:cover;border-radius:6px}
-.work .meta h3{margin:0;color:var(--text);letter-spacing:.6px}
-.work .meta .small{color:var(--muted)}
+/* HERO */
+.hero-fullscreen{position:relative;min-height:78vh;display:flex;align-items:flex-end;padding:8rem 0 5rem;background-size:cover;background-position:center;isolation:isolate}
+.hero-fullscreen:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 35%,rgba(255,255,255,0.08),transparent 55%),linear-gradient(180deg,rgba(0,0,0,0.05),rgba(0,0,0,0.65) 70%,rgba(0,0,0,0.9))}
+.hero-content{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 1.5rem;display:flex;flex-direction:column;align-items:flex-start}
+.hero-title-big{font-size:clamp(2.9rem,6.2vw,5.2rem);line-height:.9;font-weight:900;letter-spacing:-2px;margin:0 0 1.4rem;color:#fff;text-shadow:0 6px 28px rgba(0,0,0,.55)}
+.hero-details{display:flex;gap:3rem;margin-bottom:1.6rem;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.hero-detail{position:relative;padding-left:1.1rem}
+.hero-detail:before{content:"";position:absolute;left:0;top:50%;width:.55rem;height:.55rem;background:#ff7033;border-radius:50%;transform:translateY(-50%)}
+.hero-btn{display:inline-flex;align-items:center;gap:.5rem;background:#ff7033;color:#fff;padding:.9rem 1.4rem;border-radius:40px;font-size:.85rem;font-weight:600;letter-spacing:.05em;box-shadow:0 8px 30px -6px rgba(255,112,51,.5);transition:.2s transform,.25s box-shadow}
+.hero-btn:hover{transform:translateY(-3px);box-shadow:0 14px 38px -6px rgba(255,112,51,.55)}
+.hero-side-info{position:absolute;right:2rem;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:flex-end;gap:.2rem}
+.side-number{font-size:2.4rem;font-weight:700;line-height:1;color:#fff}
+.side-label{font-size:.75rem;letter-spacing:.25em;color:rgba(255,255,255,.55)}
 
+/* TOURS */
+.tours-home{padding:3.5rem 0 3rem;max-width:1180px;margin:0 auto}
+.tours-title{text-align:center;margin:0 0 2.2rem;font-size:.78rem;letter-spacing:.4em;font-weight:600;color:rgba(255,255,255,.65)}
+.tours-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+.tour-card{position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#12161b;display:flex;align-items:flex-end;justify-content:center}
+.tour-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.78) saturate(.9);transition:.5s transform}
+.tour-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.72) 6%,rgba(0,0,0,.05) 85%)}
+.tour-card:hover img{transform:scale(1.08)}
+.tour-card .overlay{position:relative;z-index:2;padding:1.1rem 1rem 1.2rem;width:100%;display:flex;flex-direction:column;align-items:flex-start}
+.tour-card h4{margin:0;font-size:.83rem;letter-spacing:.25em;color:#fff;font-weight:700}
+.tour-card p{margin:.55rem 0 0;font-size:.7rem;color:rgba(255,255,255,.7);letter-spacing:.05em}
+
+/* CTA */
+.cta-final{position:relative;margin-top:3rem;background-size:cover;background-position:center;min-height:420px;display:flex;align-items:flex-end}
+.cta-final:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.85));backdrop-filter:blur(2px)}
+.cta-content{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 1.5rem 3.5rem}
+.cta-content h2{margin:0 0 1.6rem;font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1;font-weight:800;letter-spacing:-1px;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.cta-btn{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;padding:.85rem 1.6rem;border-radius:40px;font-size:.8rem;letter-spacing:.12em;font-weight:600;backdrop-filter:blur(4px);transition:.25s background,.25s transform}
+.cta-btn:hover{background:rgba(255,255,255,.25);transform:translateY(-3px)}
+
+/* RESPONSIVO */
 @media (max-width:900px){
-  .hero-grid{flex-direction:column}
-  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto;}
-  .work{grid-template-columns:40px 80px 1fr}
+  .hero-fullscreen{min-height:70vh;padding:7rem 0 4rem}
+  .hero-details{flex-direction:column;align-items:flex-start;gap:.9rem}
+  .hero-side-info{right:1rem;top:unset;bottom:1.2rem;transform:none;flex-direction:row;gap:.6rem}
+  .side-number{font-size:1.8rem}
+  .tours-home{padding:2.8rem 1rem 2.4rem}
+  .tour-card{aspect-ratio:3/4}
+  .cta-content{padding:0 1.1rem 2.8rem}
 }
+@media (max-width:600px){
+  .hero-title-big{font-size:2.4rem}
+  .hero-details{font-size:.7rem}
+  .tours-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+}
+
+/* ACESSIBILIDADE */
+:focus-visible{outline:2px solid #ff7033;outline-offset:2px;border-radius:4px}

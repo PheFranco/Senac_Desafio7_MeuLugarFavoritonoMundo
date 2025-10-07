@@ -88,4 +88,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  // (Carrossel removido - layout atual não utiliza)
+
 });
